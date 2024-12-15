@@ -1,5 +1,5 @@
 # Bliding-Staf
-A worldedit-like addon for Minecraft: Bedrock Edition that focuses on building efficiently and effortlessly.
+A worldedit-like addon for Minecraft: Bedrock Edition that focuses on building efficiently and effortlessly.<br>
 Newer versions can be downloaded here: https://github.com/JestMeow/Bliding-Staf/releases/tag/Downloads
 
 ## About
