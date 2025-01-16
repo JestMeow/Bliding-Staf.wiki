@@ -11,7 +11,7 @@ Bliding Staf is an addon or script for Minecraft: Bedrock Edition that serves as
 - Feel free to request changes. (I'm too lazy to optimize my code so ples do so for me :3)
 
 
-# User manual
+# User Manual
 Once you have successfully imported the script in the form of a behaviour pack, you can activate it to a world. Make sure that Beta's APIs is activated on the experiments.
 - I recommend enabling content log files and content log GUI while using this addon. That way, you can know if the addon is working or not.
 - If content log files and content log GUI is enabled, once loading the world, the script will greet you with a message of "Working...". If it did not greet you, then one of these factors might be the reason:
