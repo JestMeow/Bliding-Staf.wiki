@@ -201,19 +201,19 @@ There also exist sub-commands for more complex commands like set, noise, and sha
         - Generates a sphere which point is on the floor of the coordinates of the player, in other words, on the coordinates of the player, rounded down to the lowest integer.
         - Usage
           ```
-          .shape sphere <radius> <block(any)> <block permutation(Optional)> <placement type(Optional)>
+          .shape sphere <radius> <block(any)> <block> <permutation(Optional)> <placement type(Optional)>
           ```
       2. cone
          - Generates a cone on the player's position.
          - Usage
            ```
-           .shape cone <radius> <height> rot <rotX> <rotZ> <block permutation(Optional)> <placement type(Optional)>
+           .shape cone <radius> <height> rot <rotX> <rotZ> <block> <permutation(Optional)> <placement type(Optional)>
            ```
       3. cylinder
          - Generates a cylinder on the player's position.
          - Usage
            ```
-           .shape cylinder <radius> <height> rot <rotX> <rotZ> <block permutation(Optional)> <placement type(Optional)>
+           .shape cylinder <radius> <height> rot <rotX> <rotZ> <block> <permutation(Optional)> <placement type(Optional)>
            ```
 
 # Misc
